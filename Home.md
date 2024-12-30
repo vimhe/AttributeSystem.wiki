@@ -23,3 +23,11 @@ Place the plugin in the project pulgins directory
 
 ![image](https://github.com/user-attachments/assets/ad6365de-1dc8-4f2e-aa89-963a18f990b0)
 
+# Blueprint Description
+
+Assets: Character Skelemesh,Animation,Material
+Blueprints: PlayerCharacter, UMG, GameMode
+Config:AttributeConfig,UmgConfig
+Input: Input Actions
+Map: Test Map
+

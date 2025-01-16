@@ -9,6 +9,11 @@ Place the plugin in the project pulgins directory
 
 ![image](https://github.com/user-attachments/assets/54d67da3-1417-4730-924e-329c942f97a4)
 
+# How to read attribute data
+
+Find BP_Player, Find PrefabDataComponent, 
+If RoleAttrID can find data in DT_AttributeConfig, set the value in the table, otherwise set it to the value in prefabdatacomponent.
+
 # How to create new Role Attribute
 
 1.Open DT_AttributeConfig.

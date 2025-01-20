@@ -9,10 +9,44 @@ Place the plugin in the project pulgins directory
 
 ![image](https://github.com/user-attachments/assets/54d67da3-1417-4730-924e-329c942f97a4)
 
-# How to read attribute data
+# How to create, read and apply one attribute data, like MaxMoveSpeed
+
+1. Edit ZActAttributeSet.h, add Code
+
+`	UPROPERTY(BlueprintReadOnly, Category = "MaxMoveSpeed")
+	FGameplayAttributeData MaxMoveSpeed;
+	ATTRIBUTE_ACCESSORS_PUSH_MODEL(UZActAttributeSet, MaxMoveSpeed)`
+
+2. Edit UPrefabDataComponent, add Code
+
+`UPROPERTY(EditAnywhere, BlueprintReadWrite,Category = PrefabData)
+	int MaxMoveSpeed = 10;`
+
+3. Edit AttributeConfig.h , add Code
+
+`	UPROPERTY(BlueprintReadWrite, EditAnywhere, Category = RoleData)
+	float MaxMoveSpeed;`
+
+4. Edit CharacterDataComponent.cpp, add Code
+
+`ActAttribute->SetMaxMoveSpeed(AttributeConfig.MaxMoveSpeed);`
+
+`ActAttribute->SetMaxMoveSpeed(ActCharacter->PrefabDataComponent->MaxMoveSpeed);`
+
+5. Apply Attribute MaxMoveSpeed to character 
+
+`ActCharacter->GetCharacterMovement()->MaxWalkSpeed = ActCharacter->GetActAttribute()->GetMaxMoveSpeed();`
+
+6. Compile completed
 
 Find BP_Player, Find PrefabDataComponent, 
 If RoleAttrID can find data in DT_AttributeConfig, set the value in the table, otherwise set it to the value in prefabdatacomponent.
+
+Modify MaxWalkSpeed in DT_AttributeConfig or PrefabDataComponent, Your character will gain a new maximum movement speed attribute value
+
+7. Blueprint get attribute, For example, MaxHealth 
+
+![image](https://github.com/user-attachments/assets/c5ada817-a194-4825-9e7a-71384a31797a)
 
 # How to create new Role Attribute
 

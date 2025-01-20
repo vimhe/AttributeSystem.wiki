@@ -46,7 +46,7 @@ Modify MaxWalkSpeed in DT_AttributeConfig or PrefabDataComponent, Your character
 
 7. Blueprint get attribute, For example, MaxHealth 
 
-![image](https://github.com/user-attachments/assets/c5ada817-a194-4825-9e7a-71384a31797a)
+![image](https://github.com/user-attachments/assets/f1998583-8219-4698-86d5-81008d352acb)
 
 # How to create new Role Attribute
 

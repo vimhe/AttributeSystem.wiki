@@ -2,8 +2,16 @@
   
 # How to  run example project .
 
+## UE5.4-5.5
+
 1. Buy plugins " Attribute System based on DataTable", and download it  
 Place the plugin in the project pulgins directory
+
+##ue4.27-5.3
+
+add Axis mapping
+
+![image](https://github.com/user-attachments/assets/11913b03-3430-41da-8d84-2f57a5d2d1c2)
 
 2. Open example map, and run
 
